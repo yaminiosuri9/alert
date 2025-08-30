@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IRCTC Alerts</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f6fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #0078d4;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .alert-card {
+      background-color: #ffffff;
+      border-left: 6px solid #0078d4;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      border-radius: 5px;
+      transition: transform 0.2s;
+    }
+
+    .alert-card:hover {
+      transform: scale(1.01);
+    }
+
+    .alert-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .alert-type {
+      padding: 5px 10px;
+      border-radius: 4px;
+      color: #fff;
+      font-size: 12px;
+      text-transform: uppercase;
+    }
+
+    .info { background-color: #0078d4; }
+    .warning { background-color: #e67e22; }
+    .notice { background-color: #27ae60; }
+
+    .alert-date {
+      font-size: 12px;
+      color: #888;
+    }
+
+    .alert-message {
+      margin-top: 10px;
+      font-size: 15px;
+      color: #333;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 20px;
+      color: #777;
+      font-size: 14px;
+      background-color: #f1f1f1;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>IRCTC Alerts</h1>
+</header>
+
+<div class="container">
+
+  <div class="alert-card">
+    <div class="alert-header">
+      <span class="alert-type warning">Service Alert</span>
+      <span class="alert-date">August 20, 2025</span>
+    </div>
+    <div class="alert-message">
+      Train no. 12345 Rajdhani Express is delayed by 3 hours due to maintenance work near Kanpur. Passengers are advised to check real-time status before boarding.
+    </div>
+  </div>
+
+  <div class="alert-card">
+    <div class="alert-header">
+      <span class="alert-type info">System Update</span>
+      <span class="alert-date">August 19, 2025</span>
+    </div>
+    <div class="alert-message">
+      IRCTC website will undergo scheduled maintenance on August 21 between 1:00 AM and 4:00 AM. Ticket booking and cancellation will be unavailable during this time.
+    </div>
+  </div>
+
+  <div class="alert-card">
+    <div class="alert-header">
+      <span class="alert-type notice">Travel Advisory</span>
+      <span class="alert-date">August 18, 2025</span>
+    </div>
+    <div class="alert-message">
+      All passengers are advised to carry valid ID proof and reach the station at least 30 minutes before scheduled departure to avoid inconvenience.
+    </div>
+  </div>
+
+  <div class="alert-card">
+    <div class="alert-header">
+      <span class="alert-type warning">Weather Alert</span>
+      <span class="alert-date">August 17, 2025</span>
+    </div>
+    <div class="alert-message">
+      Due to heavy rains in Mumbai region, several local and express trains may be running late or canceled. Stay tuned for live updates.
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  &copy; 2025 IRCTC. All rights reserved. | Visit <a href="https://www.irctc.co.in" target="_blank">www.irctc.co.in</a>
+</div>
+
+</body>
+</html>
